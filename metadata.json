@@ -1,0 +1,5 @@
+{
+  "name": "Mega-Sena Statistical Generator",
+  "description": "A React application to generate Mega-Sena lottery games based on historical frequency data.",
+  "requestFramePermissions": []
+}
